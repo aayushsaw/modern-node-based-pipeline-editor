@@ -1,0 +1,25 @@
+# Dependencies
+node_modules
+.venv
+venv
+__pycache__
+.env
+
+# Build outputs
+build
+dist
+
+# VS Code
+.vscode
+
+# System
+DS_Store
+Thumbs.db
+
+# Submission zips
+*.zip
+
+# Gemini/Agent artifacts
+.gemini
+instructions_from_agent.md
+recording_script.md
